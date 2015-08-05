@@ -1,7 +1,7 @@
 For more information regarding classified ads please see [web page](http://katiska.org/classified_ads/).
 
 To get latest installable binaries 
-* for microsoft windows, see [Classified-ads-Win32.exe at builds branch](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) that is a pre-built installer. Comes with Qt and openssl. 
+* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer. Comes with Qt and openssl. 
 * for fedora21 x86_64 see [classified-ads-0.07~Edaa79f4-1.fc21.x86_64.rpm](https://github.com/operatornormal/classified-ads/raw/builds/classified-ads-0.07%7Edaa79f4-1.fc21.x86_64.rpm).
 * Ubuntu14 users might want to use the PPA system, by opening terminal and typing:  
 `sudo apt-get install software-properties-common`  
