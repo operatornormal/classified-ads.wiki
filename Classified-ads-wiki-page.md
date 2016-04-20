@@ -2,7 +2,15 @@ For more information regarding classified ads please see [web page](http://katis
 
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer. Comes with Qt and openssl. 
-* for fedora21 x86_64 see [classified-ads-0.07~daa79f4-1.fc21.x86_64.rpm](https://github.com/operatornormal/classified-ads/raw/builds/classified-ads-0.07%7Edaa79f4-1.fc21.x86_64.rpm).
+* upcoming Fedora 24: will be inclueded in Fedora's repo.
+* for Fedora23 x86_64 (Compilation):  
+`git clone https://github.com/operatornormal/classified-ads.git`  
+`cd classified-ads/graphics-highres/`  
+`make`  
+`cd ..`  
+`qmake-qt5`  
+`make`  
+`make install`  
 * Ubuntu14 users might want to use the PPA system, by opening terminal and typing:  
 `sudo apt-get install software-properties-common`  
 `sudo add-apt-repository ppa:operatornormal/classifiedads`  
