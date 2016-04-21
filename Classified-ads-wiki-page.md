@@ -3,6 +3,7 @@ For more information regarding classified ads please see [web page](http://katis
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer. Comes with Qt and openssl. 
 * upcoming Fedora 24: will be inclueded in Fedora's repo.
+* for Fedora 23+, the binary rpm package built with koji can be found here: http://koji.fedoraproject.org/koji/packageinfo?packageID=22315
 * for Fedora23 x86_64 (Compilation):  
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
