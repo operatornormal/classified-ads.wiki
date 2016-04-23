@@ -1,4 +1,5 @@
-For more information regarding classified ads please see [web page](http://katiska.org/classified_ads/).
+For more information regarding classified ads please see [web page](http://katiska.org/classified_ads/) and 
+[FAQ](http://katiska.org/classified_ads/faq.html).
 
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer. Comes with Qt and openssl. 
