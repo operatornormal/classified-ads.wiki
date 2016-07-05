@@ -13,12 +13,12 @@ To get latest installable binaries
 `qmake-qt5`  
 `make`  
 `make install`  
-* Ubuntu14 users might want to use the PPA system, by opening terminal and typing:  
+* Ubuntu14 or 16.04 "Xenial" users might want to use the PPA system, by opening terminal and typing:  
 `sudo apt-get install software-properties-common`  
 `sudo add-apt-repository ppa:operatornormal/classifiedads`  
 `sudo apt-get update`  
 `sudo apt-get install classified-ads`  
-* There is version of classified ads in gentoo, debian unstable and possibly ubuntu15.10 (wily).
+* There is version of classified ads in gentoo, debian unstable/testing and most recent ubuntu releases. Latest version is always packaged but not all linux distributions accept updated versions if there is no security issue to be fixed.
 
 For tracking the most latest development in linux, the file README.TXT at master-branch root contains build instructions - if in trouble, please ask for assistance. 
 
