@@ -1,10 +1,9 @@
 For more information regarding classified ads please see [web page](http://katiska.org/classified_ads/) and 
-[FAQ](http://katiska.org/classified_ads/faq.html).
+[FAQ](http://katiska.org/classified_ads/faq.html). Classified ads is a messaging system with no central organization providing any services, users provide the services to each others by using the software. 
 
 To get latest installable binaries 
-* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer. Comes with Qt and openssl. 
-* upcoming Fedora 24: will be inclueded in Fedora's repo.
-* for Fedora 23+, the binary rpm package built with koji can be found here: http://koji.fedoraproject.org/koji/packageinfo?packageID=22315
+* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32-0.13.exe) at builds branch that is a pre-built installer for 0.13 release. Comes with Qt and openssl. 
+* For fedora linux 24 and later, just use dnf to install.
 * for Fedora23 x86_64 (Compilation):  
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
@@ -13,7 +12,7 @@ To get latest installable binaries
 `qmake-qt5`  
 `make`  
 `make install`  
-* Ubuntu14 or 16.04 "Xenial" users might want to use the PPA system, by opening terminal and typing:  
+* Classified ads is included in ubuntu distribution but often including an old version. Ubuntu users might want to use the PPA system, by opening terminal and typing:  
 `sudo apt-get install software-properties-common`  
 `sudo add-apt-repository ppa:operatornormal/classifiedads`  
 `sudo apt-get update`  
