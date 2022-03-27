@@ -2,7 +2,7 @@ For more information regarding classified ads please see [web page](http://katis
 [FAQ](http://katiska.org/classified_ads/faq.html). Classified ads is a messaging system with no central organization providing any services, users provide the services to each others by using the software. 
 
 To get latest installable binaries 
-* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32-0.13.exe) at builds branch that is a pre-built installer for 0.13 release. Comes with Qt and openssl. 
+* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.14 release. Comes with Qt and openssl. 
 * For fedora linux 24 and later, just use dnf to install.
 * for Fedora23 x86_64 (Compilation):  
 `git clone https://github.com/operatornormal/classified-ads.git`  
