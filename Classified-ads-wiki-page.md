@@ -4,7 +4,7 @@ For more information regarding classified ads please see [web page](http://katis
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.14 release. Comes with Qt and openssl. 
 * For fedora linux 24 and later, just use dnf to install.
-* for Fedora23 x86_64 (Compilation):  
+* for Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
 `make`  
@@ -12,7 +12,7 @@ To get latest installable binaries
 `qmake-qt5`  
 `make`  
 `make install`  
-* Classified ads is included in ubuntu distribution but often including an old version. Ubuntu users might want to use the PPA system, by opening terminal and typing:  
+* Classified ads is included in ubuntu distribution but often including an old version. 20.04LTS and 22.04LTS both have old v0.13 that has serious protocol bug. Ubuntu users might want to use the PPA system, by opening terminal and typing:  
 `sudo apt-get install software-properties-common`  
 `sudo add-apt-repository ppa:operatornormal/classifiedads`  
 `sudo apt-get update`  
