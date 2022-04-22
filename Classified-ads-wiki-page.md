@@ -3,7 +3,7 @@ For more information regarding classified ads please see [web page](http://katis
 
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.14 release. Comes with Qt and openssl. 
-* For fedora linux 24 and later, just use dnf to install.
+* For fedora linux 37 and later, just use dnf to install. fedora 36 and 35 have version 0.14 pending but not in dnf repository yet. Meanwhile RPM packages for 35 and 36 may be obtained from https://koji.fedoraproject.org/koji/buildinfo?buildID=1949752 and https://koji.fedoraproject.org/koji/buildinfo?buildID=1949680 and installed by saying "sudo rpm -i classified-ads-0.14-1.fc36.x86_64.rpm" or whatever version/arch etc you downloaded.
 * for Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
