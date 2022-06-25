@@ -4,8 +4,8 @@ For more information regarding classified ads please see [web page](http://katis
 To get latest installable binaries 
 * for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.15 release. Comes with Qt and openssl. Or get it from Microsoft store. If you install from Microsoft store, you get automatic updates when next version rolls out so for windows users this may be the recommended method. Application is listed at https://apps.microsoft.com/store/detail/classifiedads/9NBLGGH4WQFZ?hl=fi-fi&gl=FI and v0.15 update has been submitted to the store. 
 * For fedora linux 37 and later, just use dnf to install. Fedora 36 and 35 have version 0.15 in updates. 
-* For Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
 * For debian testing just install from apt, v0.15 is in repository. Same for Ubuntu 22.10. For older versions of Ubuntu, check PPA system as described below. 
+* For Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
 `make`  
