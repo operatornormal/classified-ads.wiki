@@ -2,9 +2,10 @@ For more information regarding classified ads please see [web page](http://katis
 [FAQ](http://katiska.org/classified_ads/faq.html). Classified ads is a messaging system with no central organization providing any services, users provide the services to each others by using the software. 
 
 To get latest installable binaries 
-* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.14 release. Comes with Qt and openssl. 
-* For fedora linux 37 and later, just use dnf to install. fedora 36 and 35 have version 0.14 pending but not in dnf repository yet. Meanwhile RPM packages for 35 and 36 may be obtained from https://koji.fedoraproject.org/koji/buildinfo?buildID=1949752 and https://koji.fedoraproject.org/koji/buildinfo?buildID=1949680 and installed by saying "sudo rpm -i classified-ads-0.14-1.fc36.x86_64.rpm" or whatever version/arch etc you downloaded.
-* for Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
+* for microsoft windows, see [Classified-ads-Win32.exe](https://github.com/operatornormal/classified-ads/raw/builds/Classified-ads-Win32.exe) at builds branch that is a pre-built installer for 0.15 release. Comes with Qt and openssl. Or get it from Microsoft store. If you install from Microsoft store, you get automatic updates when next version rolls out so for windows users this may be the recommended method. Application is listed at https://apps.microsoft.com/store/detail/classifiedads/9NBLGGH4WQFZ?hl=fi-fi&gl=FI and v0.15 update has been submitted to the store. 
+* For fedora linux 37 and later, just use dnf to install. Fedora 36 and 35 have version 0.15 in updates. 
+* For Fedora23 x86_64 (Compilation) check build-time dependencies from README.TXT, then do:  
+* For debian testing just install from apt, v0.15 is in repository. Same for Ubuntu 22.10. For older versions of Ubuntu, check PPA system as described below. 
 `git clone https://github.com/operatornormal/classified-ads.git`  
 `cd classified-ads/graphics-highres/`  
 `make`  
