@@ -22,7 +22,7 @@ To get latest installable binaries
 
 There is translations to several languages but many of the translations are incomplete (only some words translated) and more can be added, there is thousands of languages in the world. If willing to participate in translations, there are several options
  * Fedora has nice web-based tool for translations at https://translate.fedoraproject.org/projects/classified-ads/ and changes made there appear in github as pull requests that can be easily added to project.
- * Forking the project and editing po-files in directory po works with any tool you may want to use, resulting translation files may be again delivered as pull request or ticket attachments.
+ * Forking the project or just downloading the source and editing po-files in directory po works with any tool you may want to use, resulting translation files may be again delivered as pull request or ticket attachments.
 
 For tracking the most latest development in linux, the file README.TXT at master-branch root contains build instructions - if in trouble, please ask for assistance. 
 
