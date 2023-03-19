@@ -20,6 +20,10 @@ To get latest installable binaries
 `sudo apt-get install classified-ads`  
 * There is version of classified ads in gentoo, debian unstable/testing and most recent ubuntu releases. Latest version is always packaged but not all linux distributions accept updated versions if there is no security issue to be fixed.
 
+There is translations to several languages but many of the translations are incomplete (only some words translated) and more can be added, there is thousands of languages in the world. If willing to participate in translations, there are several options
+ * Fedora has nice web-based tool for translations at https://translate.fedoraproject.org/projects/classified-ads/ and changes made there appear in github as pull requests that can be easily added to project.
+ * Forking the project and editing po-files in directory po works with any tool you may want to use, resulting translation files may be again delivered as pull request or ticket attachments.
+
 For tracking the most latest development in linux, the file README.TXT at master-branch root contains build instructions - if in trouble, please ask for assistance. 
 
 Rumours are that sw has been successfully also built on osx and used also but as regular development team has no fruits at their disposal, exact build instructions need to be entered here by someone who can test the steps. Basically same steps as for rest of the unix-flavours should be good for osx also. 
